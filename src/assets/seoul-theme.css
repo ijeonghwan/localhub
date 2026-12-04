@@ -1,0 +1,68 @@
+:root {
+  /* 브랜드 포인트 컬러: 인디고 베이스 + 비비드 그라데이션 */
+  --seoul-indigo: #0f172a;
+  --seoul-sky: #60a5fa;
+  --seoul-teal: #0ea5a4;
+  --seoul-gold: #f59e0b;
+  --surface: #ffffff;
+  --muted: #64748b;
+  --radius: 12px;
+  --shadow: 0 10px 30px rgba(2, 6, 23, 0.12);
+  --glass: rgba(255, 255, 255, 0.8);
+  --glass-border: rgba(15, 23, 42, 0.06);
+  --max-width-chat: 680px;
+  --font-system:
+    'Noto Sans KR', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+
+  /* 포인트 컬러 팔레트 */
+  --primary: #4f46e5;
+  --primary-dark: #3730a3;
+  --primary-light: #818cf8;
+  --accent-teal: #0ea5a4;
+  --accent-gold: #f59e0b;
+  --accent-coral: #f43f5e;
+  --accent-violet: #8b5cf6;
+
+  --gradient-primary: linear-gradient(135deg, #4f46e5 0%, #7c3aed 50%, #ec4899 100%);
+  --gradient-hero: linear-gradient(120deg, #eef2ff 0%, #ede9fe 45%, #fdf2f8 100%);
+  --gradient-accent: linear-gradient(135deg, #0ea5a4 0%, #4f46e5 100%);
+
+  /* 카테고리·태그를 순환시켜 쓰는 다색 포인트 컬러 */
+  --tag-color-1: #4f46e5;
+  --tag-color-2: #0ea5a4;
+  --tag-color-3: #f59e0b;
+  --tag-color-4: #f43f5e;
+  --tag-color-5: #8b5cf6;
+  --tag-color-6: #059669;
+
+  --shadow-sm: 0 2px 8px rgba(79, 70, 229, 0.08);
+  --shadow-card: 0 8px 24px rgba(79, 70, 229, 0.1);
+  --shadow-card-hover: 0 16px 36px rgba(79, 70, 229, 0.18);
+  --shadow-button: 0 6px 16px rgba(79, 70, 229, 0.28);
+
+  --transition-fast: 0.18s ease;
+  --transition-base: 0.28s cubic-bezier(0.2, 0.9, 0.3, 1);
+}
+
+* {
+  box-sizing: border-box;
+}
+html,
+body,
+#app {
+  height: 100%;
+}
+body {
+  font-family: var(--font-system);
+  background: linear-gradient(180deg, #fbfdff, #f7fbff);
+  color: var(--seoul-indigo);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+    animation: none !important;
+  }
+}

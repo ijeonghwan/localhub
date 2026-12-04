@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-07-16T05:38:14.713Z",
+  "locale": "ko",
+  "totalCount": 3727,
+  "chunkSize": 250,
+  "chunks": [
+    {
+      "file": "chunk-001.json",
+      "count": 250
+    },
+    {
+      "file": "chunk-002.json",
+      "count": 250
+    },
+    {
+      "file": "chunk-003.json",
+      "count": 250
+    },
+    {
+      "file": "chunk-004.json",
+      "count": 250
+    },
+    {
+      "file": "chunk-005.json",
+      "count": 250
+    },
+    {
+      "file": "chunk-006.json",
+      "count": 250
+    },
+    {
+      "file": "chunk-007.json",
+      "count": 250
+    },
+    {
+      "file": "chunk-008.json",
+      "count": 250
+    },
+    {
+      "file": "chunk-009.json",
+      "count": 250
+    },
+    {
+      "file": "chunk-010.json",
+      "count": 250
+    },
+    {
+      "file": "chunk-011.json",
+      "count": 250
+    },
+    {
+      "file": "chunk-012.json",
+      "count": 250
+    },
+    {
+      "file": "chunk-013.json",
+      "count": 250
+    },
+    {
+      "file": "chunk-014.json",
+      "count": 250
+    },
+    {
+      "file": "chunk-015.json",
+      "count": 227
+    }
+  ]
+}
